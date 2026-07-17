@@ -1,0 +1,28 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+
+# AWS and secrets
+.aws/
+credentials
+config.local
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
